@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<script>document.documentElement.classList.add('js')</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مصطفى علي — تصوير وسوشل ميديا</title>
+<meta name="claude:search" content="Arabic photography and social media management portfolio. Visitors move a camera lens over a blurred photo to bring it into focus, press the shutter to flip through work, filter a gallery of portrait, food and product photos, tap through social media stories on a phone, and open client logos that link to their Instagram accounts. A podcast section shows the show's logo, its guests in arch-shaped mirror frames, and links to each YouTube episode. Photos slide past in a moving strip and reveal smoothly while scrolling. Clean white and black luxury look with gold accents and WhatsApp, Instagram and Snapchat contact buttons.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#111;--mute:#6b665e;--card:#fff;--line:#e9e5de;--rec:#C9A15B;--goldt:#8E6B2A;--soft:#EDEAE4;--dark:#111}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 "Noto Kufi Arabic",Tahoma,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:"Noto Kufi Arabic",sans-serif;line-height:1.25;margin:0;font-weight:800}
+h2{font-size:clamp(32px,5vw,50px)}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--rec);outline-offset:3px}
+.band{padding-block:clamp(48px,7vw,100px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.lead{color:var(--mute);max-width:60ch;margin:14px 0 0}
+.dot{display:inline-block;width:.55em;height:.55em;border-radius:50%;background:var(--rec);margin-inline-end:.4em;vertical-align:.08em}
+.wa{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;background:#111;color:#fff;text-decoration:none;font-weight:600}
+.wa:hover{background:var(--rec);color:#111}.wa:hover svg{fill:#111}
+.wa svg{width:20px;height:20px;fill:#fff}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);color:#111;border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px;padding-inline:max(5vw,16px);max-width:none}
+nav b{font-weight:800;font-size:19px}
+nav .links{display:flex;gap:18px;margin-inline-start:auto;overflow-x:auto}
+nav .links a{text-decoration:none;color:#6b665e;white-space:nowrap;padding:10px 0}
+nav .links a:hover{color:#111}
+nav .wa{min-height:40px;padding:0 16px;font-size:15px}
+@media(max-width:760px){nav .links{display:none}nav .wa{margin-inline-start:auto}}
+
+/* hero */
+.hero{background:#fff;color:#111;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);min-height:calc(100svh - 64px)}
+.hero .txt{padding:clamp(32px,6vw,80px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center;gap:18px}
+.hero h1{font-size:clamp(38px,5vw,64px)}
+.hero h1 span{display:block;font-size:.36em;color:var(--goldt);font-weight:600;margin-top:16px}
+.hero p{color:var(--mute);max-width:42ch;margin:0}
+.hero .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.ghost{min-height:48px;padding:0 22px;border-radius:999px;border:1px solid #cfc9bf;background:none;color:#111;display:inline-flex;align-items:center;text-decoration:none}
+.ghost:hover{border-color:#111}
+.lens{position:relative;overflow:hidden;cursor:none;--x:50%;--y:45%;--r:min(170px,28vw);touch-action:pan-y;min-height:420px;background:#000}
+.lens img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.lens .soft{filter:blur(16px) brightness(.55) saturate(.8);transform:scale(1.08)}
+.lens .sharp{-webkit-mask:radial-gradient(circle var(--r) at var(--x) var(--y),#000 97%,transparent 100%);mask:radial-gradient(circle var(--r) at var(--x) var(--y),#000 97%,transparent 100%)}
+.ring{position:absolute;left:var(--x);top:var(--y);width:calc(var(--r)*2);height:calc(var(--r)*2);translate:-50% -50%;border-radius:50%;border:2px solid rgba(255,255,255,.75);box-shadow:0 0 0 1px rgba(0,0,0,.4),inset 0 0 40px rgba(0,0,0,.35);pointer-events:none}
+.ring::before,.ring::after{content:"";position:absolute;background:rgba(255,255,255,.8);left:50%;top:50%;translate:-50% -50%}
+.ring::before{width:22px;height:2px}.ring::after{width:2px;height:22px}
+.hud{position:absolute;inset:16px;pointer-events:none;font:600 14px/1 "Noto Kufi Arabic",sans-serif;color:#fff;text-shadow:0 1px 3px #000}
+.hud i{position:absolute;width:28px;height:28px;border:2px solid rgba(255,255,255,.8)}
+.hud i:nth-child(1){top:0;right:0;border-left:0;border-bottom:0}.hud i:nth-child(2){top:0;left:0;border-right:0;border-bottom:0}
+.hud i:nth-child(3){bottom:0;right:0;border-left:0;border-top:0}.hud i:nth-child(4){bottom:0;left:0;border-right:0;border-top:0}
+.hud .tl{position:absolute;top:8px;right:42px;display:flex;align-items:center}
+.hud .tl .dot{animation:blink 1.4s steps(1) infinite}
+.hud .br{position:absolute;bottom:8px;left:42px;direction:ltr}
+.hud .bl{position:absolute;bottom:8px;right:42px}
+@keyframes blink{50%{opacity:0}}
+.shutter{position:absolute;bottom:22px;left:50%;translate:-50% 0;width:64px;height:64px;border-radius:50%;border:4px solid #fff;background:rgba(255,255,255,.15);cursor:pointer;z-index:2}
+.shutter::after{content:"";position:absolute;inset:6px;border-radius:50%;background:#fff;transition:transform .12s}
+.shutter:active::after{transform:scale(.85)}
+.flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+.flash.on{animation:flash .45s ease-out}
+@keyframes flash{0%{opacity:.9}100%{opacity:0}}
+@media(max-width:860px){.hero{grid-template-columns:1fr;min-height:0}.lens{min-height:min(110vw,560px);order:-1}}
+
+.alt{background:var(--soft)}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,32px);margin-top:40px}
+.svc article{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3vw,36px)}
+.svc h3{font-size:28px;display:flex;align-items:center;gap:12px}
+.svc h3 svg{width:34px;height:34px;flex:none;stroke:var(--rec);fill:none;stroke-width:1.8}
+.svc ul{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:2px}
+.svc li{padding:12px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px}
+.svc li small{color:var(--mute);font-size:14px;text-align:end}
+@media(max-width:760px){.svc{grid-template-columns:1fr}}
+
+/* gallery */
+.ghead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{columns:4 240px;column-gap:14px;margin-top:32px}
+.grid button{display:block;width:100%;padding:0;border:0;background:none;margin:0 0 14px;break-inside:avoid;cursor:zoom-in;border-radius:14px;overflow:hidden;position:relative}
+.grid img{width:100%;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.grid button:hover img{transform:scale(1.08)}
+.grid button span{position:absolute;bottom:10px;right:10px;background:rgba(0,0,0,.6);color:#fff;font-size:13px;padding:3px 10px;border-radius:99px}
+dialog{border:0;padding:0;background:transparent;max-width:min(94vw,1000px);max-height:92vh}
+dialog::backdrop{background:rgba(0,0,0,.88)}
+dialog img{max-height:86vh;width:auto;margin:auto;border-radius:10px}
+dialog .bar{display:flex;justify-content:center;gap:10px;margin-top:10px}
+dialog .bar button{min-width:48px;min-height:44px;border-radius:99px;border:1px solid #555;background:#111;color:#fff;cursor:pointer;padding:0 16px}
+
+/* clients */
+.clients{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:16px;margin-top:30px}
+.clients a{display:block;border-radius:20px;overflow:hidden;border:1px solid var(--line);text-decoration:none;transition:transform .3s,box-shadow .3s}
+.clients a:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.12)}
+.clients .lg{aspect-ratio:3/2;display:grid;place-items:center;padding:22px}
+.clients .lg{height:190px;aspect-ratio:auto;border-bottom:1px solid var(--line)}.clients .lg img{width:auto;max-width:85%;max-height:130px;object-fit:contain}
+.clients .k{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px;font-size:15px}
+.clients .k span{direction:ltr;color:var(--mute)}
+
+/* social */
+.social{background:var(--dark);color:#efece6}
+.social .lead{color:#bdb8b0}
+.sgrid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(32px,6vw,90px);align-items:center}
+.steps{list-style:none;padding:0;margin:34px 0 0;display:grid;gap:14px}
+.steps li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;align-items:start;padding:18px;border:1px solid #2a2a2d;border-radius:18px;background:#151517}
+.steps svg{width:52px;height:52px;padding:12px;border-radius:14px;background:#2a2418;stroke:var(--rec);fill:none;stroke-width:1.8}
+.steps b{display:block;font-size:19px}
+.steps p{margin:4px 0 0;color:#bdb8b0}
+.phone{width:min(320px,80vw);aspect-ratio:9/19;border-radius:46px;background:#1c1c1e;padding:12px;box-shadow:0 0 0 2px #333,0 40px 80px rgba(0,0,0,.6),inset 0 0 0 2px #000;position:relative;margin-inline:auto}
+.screen{position:relative;height:100%;border-radius:36px;overflow:hidden;background:#000}
+.screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .4s}
+.screen img.on{opacity:1}
+.prog{position:absolute;top:14px;inset-inline:12px;display:flex;gap:4px;z-index:2}
+.prog i{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.35);overflow:hidden}
+.prog i b{display:block;height:100%;width:0;background:#fff}
+.prog i.done b{width:100%}
+.prog i.now b{animation:fill 4s linear forwards}
+@keyframes fill{to{width:100%}}
+.who{position:absolute;top:26px;inset-inline:12px;z-index:2;display:flex;align-items:center;gap:8px;color:#fff;font-size:14px;font-weight:600;text-shadow:0 1px 4px #000}
+.who img{position:static;opacity:1;width:32px;height:32px;border-radius:50%;border:2px solid var(--rec)}
+.tap{position:absolute;top:0;bottom:0;width:50%;z-index:3;background:none;border:0;cursor:pointer}
+.tap.n{left:0}.tap.p{right:0}
+.notch{position:absolute;top:20px;left:50%;translate:-50% 0;width:90px;height:24px;border-radius:20px;background:#000;z-index:4}
+.cap{text-align:center;color:#8a867f;font-size:14px;margin-top:14px}
+@media(max-width:860px){.sgrid{grid-template-columns:1fr}}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,70px);align-items:center}
+.frame{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/5}
+.frame img{width:100%;height:100%;object-fit:cover;object-position:60% 30%}
+.frame .hud{inset:14px}
+.about p{margin:18px 0 0;max-width:58ch}
+@media(max-width:760px){.about{grid-template-columns:1fr}}
+
+/* awards */
+.prize{display:inline-flex;align-items:center;gap:10px;color:#111;text-decoration:none;border:1px solid var(--line);background:var(--soft);border-radius:999px;padding:8px 16px;width:fit-content;font-size:15px}
+.prize svg{width:22px;height:22px;stroke:var(--rec);fill:none;stroke-width:1.8;flex:none}
+.prize:hover{border-color:#111}
+.award{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:center}
+.award figure{margin:0;position:relative;border-radius:22px;overflow:hidden}
+.award figcaption{position:absolute;bottom:12px;right:12px;background:rgba(0,0,0,.65);color:#fff;font-size:14px;padding:5px 14px;border-radius:99px}
+.win img{width:100%;aspect-ratio:9/14;object-fit:cover}
+.award h2{font-size:clamp(40px,6vw,72px);color:var(--goldt)}
+.aname{font-size:clamp(19px,2.2vw,24px);font-weight:600;margin:10px 0 0}
+.cer{margin-top:28px!important}
+@media(max-width:760px){.award{grid-template-columns:1fr}}
+.awards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:36px}
+.awards div{border:1.5px dashed var(--line);border-radius:20px;padding:26px;min-height:170px;display:flex;flex-direction:column;justify-content:space-between}
+.awards svg{width:44px;height:44px;stroke:var(--rec);fill:none;stroke-width:1.6}
+.awards b{font-size:19px}
+.awards small{color:var(--mute)}
+
+/* podcast */
+.pod{background:#111;color:#efece6}
+.pod .lead{color:#bdb8b0}
+.phead{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:24px;align-items:center}
+.pl{width:110px;height:110px;border-radius:50%;box-shadow:0 0 0 2px var(--rec),0 0 0 8px #111,0 0 0 9px #3a3a3a}
+.yt{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;background:#fff;color:#111;text-decoration:none;font-weight:600;transition:background .3s}
+.yt:hover{background:var(--rec)}
+.yt svg{width:22px;height:22px;fill:#e62117}
+.guests{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:22px;margin-top:44px}
+.guests:empty{display:none}
+.guest{text-align:center;text-decoration:none;color:inherit}
+.guest .m{aspect-ratio:3/4;border-radius:999px 999px 14px 14px;overflow:hidden;border:2px solid #3a3a3a;transition:border-color .4s;background:#1c1c1c}
+.guest img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.guest:hover .m{border-color:var(--rec)}
+.guest:hover img{transform:scale(1.07)}
+.guest .m{position:relative}
+.guest em{display:block;font-style:normal;color:var(--rec);font-size:14px;margin-top:14px}
+.guest b{display:block;font-size:17px;line-height:1.5}
+.play{position:absolute;left:50%;bottom:16px;translate:-50% 0;width:48px;height:48px;border-radius:50%;background:rgba(17,17,17,.7);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);opacity:0;transform:scale(.8);transition:opacity .4s,transform .4s}
+.play::after{content:"";position:absolute;left:19px;top:15px;border-style:solid;border-width:9px 0 9px 14px;border-color:transparent transparent transparent #fff}
+.guest:hover .play,.guest:focus-visible .play{opacity:1;transform:none}
+@media(hover:none){.play{opacity:1;transform:none}}
+.guest small{color:#8a867f;font-size:14px}
+@media(max-width:700px){.phead{grid-template-columns:auto minmax(0,1fr)}.yt{grid-column:1/-1;justify-self:start}.pl{width:84px;height:84px}}
+
+/* contact */
+.contact{background:var(--soft);color:#111;text-align:center}
+.contact h2{font-size:clamp(36px,6vw,64px)}
+.contact p{margin:16px auto 28px;max-width:50ch;color:var(--mute)}
+.contact .wa{background:#111;color:#fff;font-size:19px;min-height:58px;padding:0 30px}
+.contact .wa svg{fill:#fff}.contact .wa:hover svg{fill:#111}
+.contact .num{display:block;margin-top:14px;direction:ltr;font-size:18px;letter-spacing:.04em}
+.soc{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:26px}
+.soc a{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:999px;border:1.5px solid rgba(0,0,0,.3);color:#111;text-decoration:none;font-weight:600}
+.soc a:hover{background:#fff;border-color:#111}
+.soc svg{width:20px;height:20px;stroke:#111;fill:none;stroke-width:1.8}
+.soc span{direction:ltr;font-weight:400;opacity:.85}
+footer a{color:#bdb8b0}
+footer{background:var(--dark);color:#8a867f;text-align:center;padding:26px 16px;font-size:14px}
+
+/* motion */
+.js .rv{opacity:0;clip-path:inset(14% 0 0 0);transform:translateY(28px);transition:opacity .9s ease,clip-path 1.1s cubic-bezier(.2,.7,.2,1),transform 1.1s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--d,0)*90ms)}
+.js .rv.in{opacity:1;clip-path:inset(-80px);transform:none}
+.hero .txt>*{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+.hero .txt>*:nth-child(2){animation-delay:.12s}.hero .txt>*:nth-child(3){animation-delay:.24s}.hero .txt>*:nth-child(4){animation-delay:.36s}
+@keyframes up{from{opacity:0;transform:translateY(24px)}}
+.strip{overflow:hidden;padding-block:22px;background:#111;direction:ltr}
+.track{display:flex;gap:14px;width:max-content;animation:slide 80s linear infinite}
+.strip:hover .track{animation-play-state:paused}
+.track img{height:clamp(140px,17vw,220px);width:auto;border-radius:12px;flex:none}
+@keyframes slide{to{transform:translateX(-50%)}}
+.svc article{transition:transform .4s,box-shadow .4s}
+.svc article:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.07)}
+.wa,.ghost,.chips button,.soc a{transition:background .3s,color .3s,border-color .3s}
+@media(hover:hover){.grid button span{opacity:0;transform:translateY(10px);transition:opacity .4s,transform .4s}.grid button:hover span{opacity:1;transform:none}}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <b><span class="dot"></span>مصطفى علي</b>
+  <div class="links"><a href="#services">الخدمات</a><a href="#work">الأعمال</a><a href="#social">السوشل ميديا</a><a href="#clients">العملاء</a><a href="#podcast">البودكاست</a><a href="#awards">الجوائز</a><a href="#about">عنّي</a></div>
+  <a class="wa" href="https://wa.me/966541071633"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></svg>واتساب</a>
+</div></nav>
+
+<header class="hero">
+  <div class="txt">
+    <h1>مصطفى علي<span>مصوّر فوتوغرافي ومدير حسابات سوشل ميديا</span></h1>
+    <p>أصوّر منتجك وأطباقك وناسك، ثم أحوّل الصور إلى محتوى يشتغل على حساباتك. حرّك العدسة على الصورة لتراها بوضوح، واضغط زر الغالق لترى لقطة أخرى.</p>
+    <a class="prize" href="#awards"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></svg>المركز الثاني في مسابقة تصوير اللومي الحساوي 2024</a>
+    <div class="row">
+      <a class="wa" href="https://wa.me/966541071633"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>احجز جلسة تصوير</a>
+      <a class="ghost" href="#work">شاهد الأعمال</a>
+    </div>
+  </div>
+  <div class="lens" id="lens" aria-label="صورة من أعمالي، حرّك المؤشر عليها لتتضح">
+    <img class="soft" id="soft" alt="" src="img/13.webp">
+    <img class="sharp" id="sharp" alt="عطر لورا على قماش أسود" src="img/13.webp">
+    <div class="ring" aria-hidden="true"></div>
+    <div class="hud" aria-hidden="true"><i></i><i></i><i></i><i></i>
+      <span class="tl"><span class="dot"></span>REC</span>
+      <span class="bl" id="cat">منتجات</span>
+      <span class="br" id="count">01 / 20</span>
+    </div>
+    <div class="flash" id="flash"></div>
+    <button class="shutter" id="shutter" aria-label="اللقطة التالية"></button>
+  </div>
+</header>
+
+<div class="strip" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<section class="band alt" id="services"><div class="wrap">
+  <h2>خدمتان، وعين واحدة</h2>
+  <p class="lead">الصورة الجيدة نصف الطريق، والنصف الآخر أن تصل للناس الصح. أقدّم الاثنين معًا، أو كل واحدة لوحدها.</p>
+  <div class="svc">
+    <article>
+      <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h3l2-3h8l2 3h3v11H3z"/><circle cx="12" cy="13" r="4"/></svg>التصوير الفوتوغرافي</h3>
+      <ul id="photoList"></ul>
+    </article>
+    <article>
+      <h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4"/></svg>إدارة حسابات السوشل ميديا</h3>
+      <ul id="socialList"></ul>
+    </article>
+  </div>
+</div></section>
+
+<section class="band" id="work"><div class="wrap">
+  <div class="ghead">
+    <div><h2>من الأرشيف</h2><p class="lead">اضغط على أي صورة لتكبيرها.</p></div>
+    <div class="chips" id="chips" role="group" aria-label="تصفية الأعمال"></div>
+  </div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="band social" id="social"><div class="wrap sgrid">
+  <div>
+    <h2>الحساب نفسه هو المعرض</h2>
+    <p class="lead">هذه منشورات صممتها لحساب مقهى. اضغط يمين الجوال أو يساره لتتنقل بينها، كما يتنقل متابعوك.</p>
+    <ol class="steps">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg><div><b>تصميم المحتوى</b><p>منشورات وستوريز بهوية واحدة واضحة، من صوري أو من صورك.</p></div></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><div><b>كتابة المحتوى</b><p>نصوص المنشورات وخطة شهرية تعرف فيها ماذا ينزل ومتى.</p></div></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><div><b>تقارير وتحليل</b><p>تقرير شهري يوضح ما نجح وما يحتاج تعديل، وماذا نغيّر الشهر القادم.</p></div></li>
+    </ol>
+  </div>
+  <div>
+    <div class="phone rv"><div class="notch"></div><div class="screen" id="screen">
+      <div class="prog" id="prog"></div>
+      <div class="who"><img src="img/1.webp" alt="">مصطفى علي</div>
+      <button class="tap p" id="prev" aria-label="المنشور السابق"></button>
+      <button class="tap n" id="next" aria-label="المنشور التالي"></button>
+    </div></div>
+    <p class="cap">نماذج من أعمال سابقة</p>
+  </div>
+</div></section>
+
+<section class="band" id="clients"><div class="wrap">
+  <h2>اشتغلت معهم</h2>
+  <p class="lead">اضغط على أي شعار لتزور حسابهم في إنستغرام.</p>
+  <div class="clients" id="clientList"></div>
+</div></section>
+
+<section class="band pod" id="podcast"><div class="wrap">
+  <div class="phead">
+    <img class="pl" src="img/mirror.webp" alt="شعار بودكاست مرآة">
+    <div>
+      <h2>بودكاست مرآة</h2>
+      <p class="lead">إنتاج كامل لبودكاست مرآة، من التصوير إلى الحلقة الجاهزة على يوتيوب.</p>
+    </div>
+    <a class="yt" href="https://www.youtube.com/@mirrorpod1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.7 15.1V8.9L15.5 12Z"/></svg>شاهد الحلقات</a>
+  </div>
+  <div class="guests" id="guests"></div>
+</div></section>
+
+<section class="band alt" id="awards"><div class="wrap">
+  <div class="award">
+    <figure class="win rv"><img src="img/21.webp" alt="طفل يحمل سلة لومي حساوي، الصورة الفائزة"><figcaption><span class="dot"></span>الصورة الفائزة</figcaption></figure>
+    <div class="atxt">
+      <h2>المركز الثاني</h2>
+      <p class="aname">مسابقة التصوير في معرض اللومي الحساوي 2024، الأحساء</p>
+      <p class="lead">طفل بثوبه وطاقيته يحتضن سلة خوص مليئة باللومي الحساوي، في ضوء العصر بين الأشجار. صورة تحكي عن المكان وأهله قبل أن تحكي عن الثمرة.</p>
+      <figure class="cer rv" style="--d:2"><img src="img/22.webp" alt="مصطفى علي يستلم شهادة المركز الثاني في معرض اللومي الحساوي 2024"><figcaption>لحظة التكريم</figcaption></figure>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="about"><div class="wrap about">
+  <div class="frame rv"><img src="img/1.webp" alt="مصطفى علي"><div class="hud" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
+  <div>
+    <h2>خلف الكاميرا</h2>
+    <p>أنا مصطفى علي، مصوّر فوتوغرافي أعمل على تصوير المنتجات والأطباق والبورتريه والمناسبات، وأدير حسابات السوشل ميديا من التصميم إلى الكتابة إلى التقارير.</p>
+    <p>أهتم بالضوء قبل أي شيء: كيف يلمع زجاج العطر، وكيف تسيل الشوكولاتة، وكيف يرتاح الشخص أمام العدسة. وبعدها أتأكد أن الصورة تُنشر في المكان الصح وبالكلام الصح.</p>
+    <p style="margin-top:26px"><a class="wa" href="https://wa.me/966541071633"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>تكلّم معي</a></p>
+  </div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+  <h2>جاهز للّقطة القادمة؟</h2>
+  <p>أرسل لي على واتساب نوع التصوير أو الحساب الذي تريد إدارته، وأرد عليك بعرض سعر يناسبك.</p>
+  <a class="wa" href="https://wa.me/966541071633"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>راسلني على واتساب</a>
+  <span class="num">+966 54 107 1633</span>
+  <div class="soc"><a href="https://www.instagram.com/mos.alii/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>إنستغرام <span>@mos.alii</span></a><a href="https://www.snapchat.com/add/mos.alii"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c-3 0-5 2.2-5 5v2.5l-1.8.6c-.5.2-.5.8 0 1l1.6.7c-.6 1.6-1.8 2.8-3.3 3.3.4.8 1.6 1 2.6 1.1l.4 1.3 1.8-.2c1 .7 2.2 1.7 3.7 1.7s2.7-1 3.7-1.7l1.8.2.4-1.3c1-.1 2.2-.3 2.6-1.1-1.5-.5-2.7-1.7-3.3-3.3l1.6-.7c.5-.2.5-.8 0-1l-1.8-.6V8c0-2.8-2-5-5-5Z"/></svg>سناب شات <span>@mos.alii</span></a></div>
+</div></section>
+
+<footer>© مصطفى علي — تصوير فوتوغرافي وإدارة حسابات · <a href="https://www.instagram.com/mos.alii/">إنستغرام</a> · <a href="https://www.snapchat.com/add/mos.alii">سناب شات</a></footer>
+
+<dialog id="box"><img id="boxImg" alt=""><div class="bar"><button id="bPrev" aria-label="السابقة">›</button><button id="bClose">إغلاق</button><button id="bNext" aria-label="التالية">‹</button></div></dialog>
+
+<script>
+{
+const W=[
+ ...[13,11,12,14,15,16,17,18,19,20].map(n=>({n,c:'منتجات'})),
+ ...[4,5,6,7,8].map(n=>({n,c:'أكل ومشروبات'})),
+ ...[21,10,3,9,2].map(n=>({n,c:'بورتريه ومناسبات'}))
+];
+const $=id=>document.getElementById(id);
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const io=('IntersectionObserver' in window&&!calm)?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'}):null;
+const reveal=root=>root.querySelectorAll('.rv:not(.in)').forEach(el=>io?io.observe(el):el.classList.add('in'));
+$('track').innerHTML=[...W,...W].map(w=>`<img src="img/${w.n}.webp" alt="">`).join('');
+
+// services
+$('photoList').innerHTML=[['المنتجات','عطور، بخور، تغليف'],['الأكل والمطاعم','أطباق، حلا، مشروبات'],['الأشخاص والبورتريه','صور شخصية ومهنية'],['المناسبات','زواجات وحفلات وفعاليات']].map(([a,b])=>`<li><span>${a}</span><small>${b}</small></li>`).join('');
+$('socialList').innerHTML=[['تصميم المحتوى','منشورات وستوريز'],['كتابة المحتوى','نصوص وخطة شهرية'],['تقارير وتحليل','تقرير أداء شهري']].map(([a,b])=>`<li><span>${a}</span><small>${b}</small></li>`).join('');
+
+
+// clients: add one line per client
+const CL=[['reeman','حلويات ريمان','reeman.sweets','#4F2F55','تصوير منتجات'],['dcof','كافي ديكوف','dcofsa','#282828','تصوير أكل ومشروبات'],['spotlight','سبوت لايت','spot_light_media','#fff','إدارة حسابات السوشل ميديا'],['qasr','قصر سلطانة','qaser_sultana','#002c15','تصوير منتجات عطور']];
+$('clientList').innerHTML=CL.map(([img,name,ig,bg,job],k)=>`<a class="rv" style="--d:${k}" href="https://www.instagram.com/${ig}/" aria-label="${name} على إنستغرام"><div class="lg" style="background:${bg}"><img src="img/${img}.webp" alt="شعار ${name}"></div><div class="k"><b>${name}</b><span>@${ig}</span></div><div class="k" style="padding-top:0;color:var(--goldt)">${job}</div></a>`).join('');
+
+// podcast guests: [image file, name, episode, topic, video id]
+const G=[['g1','د. حامد الودعاني','الحلقة الأولى','الجراحة والسمنة','B4Dy1akB4WM'],['g2','المهندس عادل الملحم','الحلقة الثانية','رجل البلديات','qZiYDBhCVfs'],['g3','المهندس سعد العفالق','الحلقة الثالثة','هندسة ورياضة','TlwYG_LAGRQ'],['g4','أ. عبدالعزيز العمير','الحلقة الرابعة','أيقونة السياحة','_9VwDuWaX24']];
+$('guests').innerHTML=G.map(([img,name,ep,topic,id],k)=>`<a class="guest rv" style="--d:${k}" href="https://www.youtube.com/watch?v=${id}"><div class="m"><img src="img/${img}.webp" alt="${name}"><span class="play" aria-hidden="true"></span></div><em>${ep}</em><b>${name}</b><small>${topic}</small></a>`).join('');
+
+// lens hero
+const lens=$('lens'),soft=$('soft'),sharp=$('sharp');
+let i=0;
+const set=(x,y)=>{lens.style.setProperty('--x',x+'px');lens.style.setProperty('--y',y+'px')};
+lens.addEventListener('pointermove',e=>{const r=lens.getBoundingClientRect();set(e.clientX-r.left,e.clientY-r.top)});
+const hover=matchMedia('(hover:hover)').matches,still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(!hover&&!still){let t=0;const drift=()=>{t+=.008;const r=lens.getBoundingClientRect();set(r.width*(.5+.28*Math.sin(t*1.3)),r.height*(.45+.25*Math.sin(t*2.1)));requestAnimationFrame(drift)};requestAnimationFrame(drift)}
+const show=k=>{i=(k+W.length)%W.length;const w=W[i];soft.src=sharp.src=`img/${w.n}.webp`;if(!still&&sharp.animate)sharp.animate([{opacity:0},{opacity:1}],{duration:700,easing:'ease-out'});$('cat').textContent=w.c;$('count').textContent=String(i+1).padStart(2,'0')+' / '+W.length};
+let auto;const play=()=>{clearInterval(auto);if(!still)auto=setInterval(()=>show(i+1),5500)};
+lens.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')clearInterval(auto)});lens.addEventListener('pointerleave',play);
+$('shutter').addEventListener('click',()=>{const f=$('flash');f.classList.remove('on');void f.offsetWidth;f.classList.add('on');show(i+1);play()});
+play();
+show(0);
+
+// gallery
+const cats=['الكل',...new Set(W.map(w=>w.c))];let cur='الكل',list=W;
+$('chips').innerHTML=cats.map(c=>`<button aria-pressed="${c===cur}">${c}</button>`).join('');
+const draw=()=>{list=cur==='الكل'?W:W.filter(w=>w.c===cur);$('grid').innerHTML=list.map((w,k)=>`<button class="rv" style="--d:${k%4}" data-k="${k}"><img loading="lazy" src="img/${w.n}.webp" alt="${w.c}"><span>${w.c}</span></button>`).join('');reveal($('grid'))};
+$('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.textContent;for(const x of $('chips').children)x.setAttribute('aria-pressed',x===b);draw()});
+draw();
+const box=$('box');let bk=0;
+const open=k=>{bk=(k+list.length)%list.length;$('boxImg').src=`img/${list[bk].n}.webp`;$('boxImg').alt=list[bk].c};
+$('grid').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;open(+b.dataset.k);box.showModal()});
+$('bNext').onclick=()=>open(bk+1);$('bPrev').onclick=()=>open(bk-1);$('bClose').onclick=()=>box.close();
+box.addEventListener('click',e=>{if(e.target===box)box.close()});
+box.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')open(bk+1);if(e.key==='ArrowRight')open(bk-1)});
+
+// phone stories
+const S=[7,8,4,6,5],scr=$('screen');let s=0,timer;
+scr.insertAdjacentHTML('afterbegin',S.map(n=>`<img src="img/${n}.webp" alt="منشور سوشل ميديا">`).join(''));
+const imgs=[...scr.querySelectorAll(':scope > img')];
+$('prog').innerHTML=S.map(()=>'<i><b></b></i>').join('');
+const bars=[...$('prog').children];
+const story=k=>{s=(k+S.length)%S.length;imgs.forEach((m,j)=>m.classList.toggle('on',j===s));bars.forEach((b,j)=>{b.className=j<s?'done':j===s?'now':''});clearTimeout(timer);if(!still)timer=setTimeout(()=>story(s+1),4000)};
+$('next').onclick=()=>story(s+1);$('prev').onclick=()=>story(s-1);
+story(0);
+reveal(document);
+}
+</script>
+</body>
+</html>
