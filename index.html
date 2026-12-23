@@ -206,7 +206,7 @@ footer{background:var(--dark);color:#8a867f;text-align:center;padding:26px 16px;
 .hero .txt>*{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
 .hero .txt>*:nth-child(1){--i:0}.hero .txt>*:nth-child(2){--i:1}.hero .txt>*:nth-child(3){--i:2}.hero .txt>*:nth-child(4){--i:3}.hero .txt>*:nth-child(5){--i:4}.hero .txt>*:nth-child(6){--i:5}
 @keyframes up{from{opacity:0;transform:translateY(24px)}}
-.hero .txt>*{animation-delay:calc(var(--i,0)*.12s + 1.6s)}
+.hero .txt>*{animation-delay:calc(var(--i,0)*.12s + 2.3s)}
 .strip{overflow:hidden;padding-block:22px;background:#111;direction:ltr}
 .track{display:flex;gap:14px;width:max-content;animation:slide 80s linear infinite}
 .strip:hover .track{animation-play-state:paused}
@@ -218,12 +218,16 @@ footer{background:var(--dark);color:#8a867f;text-align:center;padding:26px 16px;
 @media(hover:hover){.grid button span{opacity:0;transform:translateY(10px);transition:opacity .4s,transform .4s}.grid button:hover span{opacity:1;transform:none}}
 
 /* intro + stats + rotating word (inspired by soft glass splash) */
-#splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:rgba(255,255,255,.55);-webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px);pointer-events:none;animation:splash 2.2s cubic-bezier(.7,0,.2,1) forwards}
-#splash b{font-size:clamp(34px,7vw,64px);font-weight:800;animation:splashName 2.2s cubic-bezier(.2,.7,.2,1) forwards}
-#splash b:before{content:"";display:block;width:14px;height:14px;border-radius:50%;background:var(--rec);margin:0 auto 18px;animation:pulse 1s ease-in-out infinite alternate}
-@keyframes splash{0%,70%{clip-path:circle(150% at 50% 50%);visibility:visible}100%{clip-path:circle(0 at 50% 50%);visibility:hidden}}
-@keyframes splashName{0%{transform:scale(.6);opacity:0}25%,65%{transform:scale(1);opacity:1}100%{transform:scale(1.8);opacity:0}}
-@keyframes pulse{to{transform:scale(1.7);opacity:.5}}
+#splash{position:fixed;inset:0;z-index:9999;pointer-events:none;animation:sv 2.7s steps(1) forwards}
+#splash svg{position:absolute;inset:0;width:100%;height:100%}
+#splash .ap{transform-box:view-box;transform-origin:50px 50px;animation:ap 2.7s cubic-bezier(.65,0,.25,1) forwards}
+#splash .rim{fill:none;stroke:#C9A15B;stroke-width:.35}
+#splash img{position:absolute;top:50%;left:50%;width:clamp(96px,16vw,150px);margin:calc(clamp(96px,16vw,150px)/-2) 0 0 calc(clamp(96px,16vw,150px)/-2);animation:lg 2.7s ease forwards}
+#splash .fl{position:absolute;inset:0;background:#fff;opacity:0;animation:fl 2.7s linear forwards}
+@keyframes sv{0%{visibility:visible}100%{visibility:hidden}}
+@keyframes ap{0%,22%{transform:scale(.001) rotate(0)}42%{transform:scale(1.5) rotate(25deg)}56%{transform:scale(.001) rotate(60deg)}62%{transform:scale(.001) rotate(60deg)}100%{transform:scale(13) rotate(150deg)}}
+@keyframes lg{0%{opacity:0;transform:scale(.7)}16%,36%{opacity:1;transform:scale(1)}44%,52%{opacity:0;transform:scale(1)}58%,64%{opacity:1;transform:scale(1)}82%,100%{opacity:0;transform:scale(1.5)}}
+@keyframes fl{0%,56%{opacity:0}58%{opacity:.85}66%,100%{opacity:0}}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .stats div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px 8px;box-shadow:0 10px 30px rgba(0,0,0,.06);display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;transition:transform .4s,box-shadow .4s;animation:float 5s ease-in-out infinite}
 .stats div:nth-child(2){animation-delay:-1.6s}.stats div:nth-child(3){animation-delay:-3.2s}
@@ -266,14 +270,12 @@ h2 em{font-style:normal;color:var(--goldt)}
 .hero h1 span{font-family:"Noto Kufi Arabic",sans-serif}
 nav .nm{display:flex;align-items:center;gap:10px;font-size:24px}
 .lgo{width:38px;height:38px;flex:none}
-#splash b:before{display:none}
-#splash b{font-size:clamp(44px,9vw,84px)}
 
 @media(prefers-reduced-motion:reduce){#splash{display:none}*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<div id="splash" aria-hidden="true"><b class="nm"><img class="lgo" src="img/logo.svg" alt="" style="display:block;width:96px;margin:0 auto 14px">مصطفى علي</b></div>
+<div id="splash" aria-hidden="true"><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice"><defs><mask id="hole"><rect width="100" height="100" fill="#fff"/><polygon class="ap" fill="#000" points="60,50 55,58.66 45,58.66 40,50 45,41.34 55,41.34"/></mask></defs><rect width="100" height="100" fill="#0d0d0d" mask="url(#hole)"/><polygon class="ap rim" points="60,50 55,58.66 45,58.66 40,50 45,41.34 55,41.34"/></svg><div class="fl"></div><img src="img/logo.svg" alt=""></div>
 
 <nav><div class="wrap">
   <b class="nm"><img class="lgo" src="img/logo.svg" alt="">مصطفى علي</b>
@@ -433,7 +435,7 @@ $('track').innerHTML=[...W,...W].map(w=>`<img src="img/${w.n}.webp" alt="">`).jo
 {const ws=['أصوّر منتجك','أدير حسابك','أنتج بودكاستك','أصمّم محتواك'],r=$('rot');let k=0;
 if(!calm)setInterval(()=>{r.classList.add('out');setTimeout(()=>{r.textContent=ws[k=++k%ws.length];r.classList.remove('out')},450)},2600);
 const run=el=>{const n=+el.dataset.n,t0=performance.now();const f=t=>{const x=Math.min(1,(t-t0)/1400);el.textContent=Math.round(n*(1-Math.pow(1-x,3)));if(x<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
-document.querySelectorAll('[data-n]').forEach(el=>calm?el.textContent=el.dataset.n:setTimeout(()=>run(el),1900))}
+document.querySelectorAll('[data-n]').forEach(el=>calm?el.textContent=el.dataset.n:setTimeout(()=>run(el),2500))}
 
 // services
 $('photoList').innerHTML=[['المنتجات','عطور، بخور، تغليف'],['الأكل والمطاعم','أطباق، حلا، مشروبات'],['الأشخاص والبورتريه','صور شخصية ومهنية'],['المناسبات','زواجات وحفلات وفعاليات']].map(([a,b])=>`<li><span>${a}</span><small>${b}</small></li>`).join('');
