@@ -418,13 +418,9 @@ nav .nm{display:flex;align-items:center;gap:10px;font-size:24px}
 
 <dialog id="box"><img id="boxImg" alt=""><div class="bar"><button id="bPrev" aria-label="السابقة">›</button><button id="bClose">إغلاق</button><button id="bNext" aria-label="التالية">‹</button></div></dialog>
 
-<script>
+<script type="module">
 {
-const W=[
- ...[13,11,12,14,15,16,17,18,19,20].map(n=>({n,c:'منتجات'})),
- ...[4,5,6,7,8].map(n=>({n,c:'أكل ومشروبات'})),
- ...[21,10,3,9,2].map(n=>({n,c:'بورتريه ومناسبات'}))
-];
+const W=await fetch('photos.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>[{n:'13',c:'منتجات'},{n:'4',c:'أكل ومشروبات'},{n:'21',c:'بورتريه ومناسبات'}]);
 const $=id=>document.getElementById(id);
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const io=('IntersectionObserver' in window&&!calm)?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'}):null;
